@@ -11,28 +11,13 @@
     --bg-card: #1a1a1a;
     --text-primary: #f5f5f5;
     --text-secondary: #b3b3b3;
-
-    /* Modern Professional Color Scheme */
-    --accent-primary: #4361ee;
-    /* Deep Blue - Professional & Tech-focused */
-    --accent-secondary: #00f5d4;
-    /* Cyber Teal - Modern & Energetic */
-    --accent-highlight: #a855f7;
-    /* Electric Purple - Creative Touch */
-
-    /* Legacy support (mapped to new colors) */
-    --accent-purple: var(--accent-primary);
-    --accent-teal: var(--accent-secondary);
-    --accent-neon: var(--accent-secondary);
-
-    /* Gradients */
-    --accent-gradient: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
-    --accent-gradient-alt: linear-gradient(45deg, var(--accent-highlight), var(--accent-secondary));
-    --accent-gradient-vibrant: linear-gradient(135deg, var(--accent-primary), var(--accent-highlight), var(--accent-secondary));
-
-    /* Glitch Effects */
-    --glitch-color-1: rgba(67, 97, 238, 0.7);
-    --glitch-color-2: rgba(0, 245, 212, 0.7);
+    --accent-purple: #9d4edd;
+    --accent-teal: #06d6a0;
+    --accent-neon: #00f5d4;
+    --accent-gradient: linear-gradient(90deg, var(--accent-purple), var(--accent-teal));
+    --accent-gradient-alt: linear-gradient(45deg, var(--accent-purple), var(--accent-neon));
+    --glitch-color-1: rgba(255, 0, 128, 0.7);
+    --glitch-color-2: rgba(0, 255, 255, 0.7);
 
     /* Spacing */
     --spacing-xs: 0.5rem;
@@ -60,23 +45,11 @@ body.light-mode {
     --bg-card: #ffffff;
     --text-primary: #121212;
     --text-secondary: #555555;
-
-    /* Light Mode Colors */
-    --accent-primary: #3451db;
-    /* Slightly darker blue for light mode */
-    --accent-secondary: #00d4b8;
-    /* Adjusted teal for better contrast */
-    --accent-highlight: #9333ea;
-    /* Deeper purple for light mode */
-
-    /* Legacy support */
-    --accent-purple: var(--accent-primary);
-    --accent-teal: var(--accent-secondary);
-    --accent-neon: var(--accent-secondary);
-
-    /* Light Mode Glitch */
-    --glitch-color-1: rgba(67, 97, 238, 0.4);
-    --glitch-color-2: rgba(0, 245, 212, 0.4);
+    --accent-purple: #9d4edd;
+    --accent-teal: #06d6a0;
+    --accent-neon: #f72585;
+    --glitch-color-1: rgba(255, 0, 128, 0.3);
+    --glitch-color-2: rgba(0, 255, 255, 0.3);
 }
 
 * {
