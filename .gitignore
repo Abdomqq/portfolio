@@ -1,0 +1,14 @@
+# Temp preview / screenshot artifacts
+_*.png
+_*.html
+*.tmp
+
+# Extracted CV text
+profile_extracted.txt
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+
+# Local PDF-text helper
+extract_pdf.py

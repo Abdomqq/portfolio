@@ -4,806 +4,466 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Creative portfolio of a software developer and automation engineer">
-    <title>Digital Playground | Software & Automation Engineer</title>
+    <meta name="description"
+        content="Abdelfattah Mohammed — AI & Automation Engineer and Full-Stack Developer based in Cairo. I build AI agents, automation, and full-stack web apps end-to-end — from MEAN/React front-ends to Python back-ends.">
+    <meta name="author" content="Abdelfattah Mohammed">
+    <meta property="og:title" content="Abdelfattah Mohammed — AI & Automation Engineer · Full-Stack Developer">
+    <meta property="og:description"
+        content="I build AI agents, automation, and full-stack web apps end-to-end — turning manual work into flow and data into decisions.">
+    <meta property="og:type" content="website">
+    <title>Abdelfattah Mohammed — AI &amp; Automation Engineer · Full-Stack Developer</title>
+
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a0b0d'/><text x='50' y='68' font-family='monospace' font-size='46' font-weight='700' fill='%23c6f24e' text-anchor='middle'>AM</text></svg>">
+
     <link rel="stylesheet" href="css/styles.css">
-    <!-- Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts - Using more creative fonts -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap"
         rel="stylesheet">
-    <!-- AOS Animation Library -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- Typed.js for dynamic text animation -->
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    <!-- Chart.js for skills visualization -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <!-- GSAP for advanced animations -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
 </head>
 
 <body>
-    <!-- Header & Navigation -->
-    <header>
-        <div class="container">
-            <nav>
-                <div class="logo"><span class="logo-text">{ Code<span class="accent">Lab</span> }</span></div>
-                <ul class="nav-links">
-                    <li><a href="#home" class="nav-link"><span class="nav-number">01.</span>Home</a></li>
-                    <li><a href="#about" class="nav-link"><span class="nav-number">02.</span>Journey</a></li>
-                    <li><a href="#projects" class="nav-link"><span class="nav-number">03.</span>Projects</a></li>
-                    <li><a href="#skills" class="nav-link"><span class="nav-number">04.</span>Skills</a></li>
-                    <li><a href="#philosophy" class="nav-link"><span class="nav-number">05.</span>Philosophy</a></li>
-                    <li><a href="#contact" class="nav-link"><span class="nav-number">06.</span>Connect</a></li>
+    <!-- Decorative background layers -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+    <div class="bg-grain" aria-hidden="true"></div>
+
+    <!-- Skip link for accessibility -->
+    <a href="#home" class="skip-link">Skip to content</a>
+
+    <!-- Header / Nav -->
+    <header class="site-header" id="siteHeader">
+        <div class="container nav-wrap">
+            <a href="#home" class="brand" aria-label="Abdelfattah Mohammed — home">
+                <span class="brand-mark">AM</span>
+                <span class="brand-word">abdelfattah<span class="brand-dot">.</span>dev</span>
+            </a>
+
+            <nav class="nav" aria-label="Primary">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="nav-link"><span class="nav-idx">01</span> home</a></li>
+                    <li><a href="#about" class="nav-link"><span class="nav-idx">02</span> about</a></li>
+                    <li><a href="#work" class="nav-link"><span class="nav-idx">03</span> work</a></li>
+                    <li><a href="#projects" class="nav-link"><span class="nav-idx">04</span> projects</a></li>
+                    <li><a href="#stack" class="nav-link"><span class="nav-idx">05</span> stack</a></li>
+                    <li><a href="#contact" class="nav-link"><span class="nav-idx">06</span> contact</a></li>
                 </ul>
-                <div class="theme-toggle">
-                    <i class="fas fa-moon"></i>
-                </div>
-                <div class="hamburger">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
             </nav>
+
+            <a href="#contact" class="btn btn-ghost nav-cta">let's talk</a>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="glitch-overlay"></div>
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text" data-aos="fade-right" data-aos-duration="1000">
-                    <div class="hero-greeting">Hello there, I'm</div>
-                    <h1 class="glitch-text" data-text="Abdelfattah Mohammed">Abdelfattah Mohammed</h1>
-                    <h2 class="hero-subtitle">Software Developer & <span class="typed-text"></span></h2>
-                    <p class="tagline">Turning <span class="highlight">Ideas into Code</span> & <span
-                            class="highlight">Chaos into Flow</span></p>
-
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn primary-btn"><span>Explore My Work</span></a>
-                        <a href="#contact" class="btn secondary-btn"><span>Let's Connect</span></a>
+    <main>
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow reveal" data-reveal>
+                        <span class="status-dot"></span> available for opportunities · Cairo, EG
+                    </p>
+                    <h1 class="hero-title">
+                        <span class="reveal" data-reveal data-reveal-delay="1">Abdelfattah</span>
+                        <span class="reveal hero-title-accent" data-reveal data-reveal-delay="2">Mohammed</span>
+                    </h1>
+                    <p class="hero-role reveal" data-reveal data-reveal-delay="3">
+                        AI &amp; Automation Engineer <span class="role-sep">·</span> Full-Stack Developer
+                    </p>
+                    <p class="hero-lede reveal" data-reveal data-reveal-delay="4">
+                        I build AI agents, automation, and <span class="hl">full-stack web apps</span> end-to-end —
+                        turning manual work into <span class="hl">flow</span> and raw data into
+                        <span class="hl">decisions</span>.
+                    </p>
+                    <div class="hero-actions reveal" data-reveal data-reveal-delay="5">
+                        <a href="#projects" class="btn btn-solid">
+                            view work
+                            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                                <path d="M5 12h14M13 6l6 6-6 6" />
+                            </svg>
+                        </a>
+                        <a href="Profile.pdf" class="btn btn-ghost" download="Abdelfattah-Mohammed-CV.pdf">
+                            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                                <path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" />
+                            </svg>
+                            download CV
+                        </a>
                     </div>
                 </div>
 
-                <div class="hero-visual" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">
-                    <div class="avatar-container">
-                        <div class="avatar-circle">
-                            <img src="assets/profile-placeholder.svg" alt="Developer Avatar" class="avatar-image">
-                        </div>
-                        <div class="orbit">
-                            <div class="tech-icon"><i class="fab fa-js"></i></div>
-                            <div class="tech-icon"><i class="fab fa-python"></i></div>
-                            <div class="tech-icon"><i class="fab fa-react"></i></div>
-                            <div class="tech-icon"><i class="fas fa-robot"></i></div>
-                        </div>
+                <!-- Terminal card -->
+                <div class="terminal reveal" data-reveal data-reveal-delay="3" aria-hidden="true">
+                    <div class="terminal-bar">
+                        <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
+                        <span class="terminal-title">abdelfattah — zsh</span>
                     </div>
+                    <div class="terminal-body" id="terminal"></div>
                 </div>
             </div>
 
-            <div class="scroll-indicator">
-                <div class="mouse">
-                    <div class="wheel"></div>
-                </div>
-                <div class="arrow-scroll">
-                    <span></span>
-                </div>
-            </div>
-        </div>
-    </section>
+            <a href="#about" class="scroll-hint" aria-label="Scroll to about">
+                <span>scroll</span>
+                <span class="scroll-line"></span>
+            </a>
+        </section>
 
-    <!-- About/Journey Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">My <span class="accent">Journey</span></h2>
-            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">The path that led me to code &
-                automation</p>
-
-            <div class="timeline" data-aos="fade-up" data-aos-delay="200">
-                <!-- Timeline Item 1 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
-                    <div class="timeline-content" data-aos="fade-right">
-                        <div class="timeline-date">2015</div>
-                        <h3>Computer Science Degree</h3>
-                        <p>Graduated with honors, specializing in software engineering and algorithms. Built my first
-                            automation tools for campus research projects.</p>
-                        <div class="timeline-tech-stack">
-                            <span>Java</span>
-                            <span>Python</span>
-                            <span>Algorithms</span>
-                        </div>
-                    </div>
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-head reveal" data-reveal>
+                    <span class="section-tag">// 02 — about</span>
+                    <h2 class="section-title">I build the whole thing — <span class="hl">front-end to AI</span>.</h2>
                 </div>
 
-                <!-- Timeline Item 2 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"><i class="fas fa-briefcase"></i></div>
-                    <div class="timeline-content" data-aos="fade-left">
-                        <div class="timeline-date">2016-2018</div>
-                        <h3>Junior Developer at TechStart</h3>
-                        <p>Cut my teeth on real-world projects, developing web applications and my first
-                            production-level automation scripts.</p>
-                        <div class="timeline-tech-stack">
-                            <span>JavaScript</span>
-                            <span>React</span>
-                            <span>Node.js</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Timeline Item 3 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"><i class="fas fa-rocket"></i></div>
-                    <div class="timeline-content" data-aos="fade-right">
-                        <div class="timeline-date">2018-2020</div>
-                        <h3>Senior Developer at InnovateCorp</h3>
-                        <p>Led development of enterprise automation solutions that reduced manual processes by 75%.
-                            Implemented CI/CD pipelines and microservices architecture.</p>
-                        <div class="timeline-tech-stack">
-                            <span>Docker</span>
-                            <span>Kubernetes</span>
-                            <span>AWS</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Timeline Item 4 -->
-                <div class="timeline-item">
-                    <div class="timeline-dot"><i class="fas fa-lightbulb"></i></div>
-                    <div class="timeline-content" data-aos="fade-left">
-                        <div class="timeline-date">2020-Present</div>
-                        <h3>Automation Architect & Freelance Developer</h3>
-                        <p>Designing end-to-end automation solutions for businesses. Specializing in workflow
-                            optimization, RPA, and custom software development.</p>
-                        <div class="timeline-tech-stack">
-                            <span>n8n</span>
-                            <span>Python</span>
-                            <span>React</span>
-                            <span>Cloud</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="about-stats" data-aos="fade-up">
-                <div class="stat" data-aos="zoom-in" data-aos-delay="100">
-                    <div class="stat-value">5+</div>
-                    <div class="stat-label">Years<br>Experience</div>
-                </div>
-                <div class="stat" data-aos="zoom-in" data-aos-delay="200">
-                    <div class="stat-value">50+</div>
-                    <div class="stat-label">Projects<br>Completed</div>
-                </div>
-                <div class="stat" data-aos="zoom-in" data-aos-delay="300">
-                    <div class="stat-value">20+</div>
-                    <div class="stat-label">Happy<br>Clients</div>
-                </div>
-                <div class="stat" data-aos="zoom-in" data-aos-delay="400">
-                    <div class="stat-value">1000+</div>
-                    <div class="stat-label">Coffee<br>Cups</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Featured <span class="accent">Projects</span></h2>
-            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">A showcase of my technical playground
-            </p>
-
-            <div class="project-filters" data-aos="fade-up" data-aos-delay="200">
-                <button class="filter-btn active" data-filter="all">All Projects</button>
-                <button class="filter-btn" data-filter="web">Web Dev</button>
-                <button class="filter-btn" data-filter="automation">Automation</button>
-                <button class="filter-btn" data-filter="ai">AI/ML</button>
-            </div>
-
-            <div class="projects-grid">
-                <!-- Project 1 -->
-                <div class="project-card" data-category="automation" data-aos="fade-up" data-aos-delay="100">
-                    <div class="project-inner">
-                        <div class="project-front">
-                            <div class="project-image">
-                                <img src="assets/project1.svg" alt="Automated Workflow System">
-                                <div class="project-overlay">
-                                    <div class="project-overlay-content">
-                                        <h3>Automated Workflow System</h3>
-                                        <div class="project-tags">
-                                            <span>n8n</span>
-                                            <span>Node.js</span>
-                                            <span>API</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-back">
-                            <div class="project-content">
-                                <h3>Automated Workflow System</h3>
-                                <p>A comprehensive workflow automation system built with n8n and custom APIs that
-                                    reduced manual processing time by 80%.</p>
-                                <ul class="project-features">
-                                    <li><i class="fas fa-check-circle"></i> API integration hub</li>
-                                    <li><i class="fas fa-check-circle"></i> Custom workflow editor</li>
-                                    <li><i class="fas fa-check-circle"></i> Real-time monitoring</li>
-                                </ul>
-                                <div class="project-links">
-                                    <a href="#" class="btn small-btn"><i class="fas fa-external-link-alt"></i> Live
-                                        Demo</a>
-                                    <a href="#" class="btn small-btn secondary-btn"><i class="fab fa-github"></i>
-                                        Source</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card" data-category="web" data-aos="fade-up" data-aos-delay="200">
-                    <div class="project-inner">
-                        <div class="project-front">
-                            <div class="project-image">
-                                <img src="assets/project2.svg" alt="Interactive Data Dashboard">
-                                <div class="project-overlay">
-                                    <div class="project-overlay-content">
-                                        <h3>Interactive Data Dashboard</h3>
-                                        <div class="project-tags">
-                                            <span>React</span>
-                                            <span>D3.js</span>
-                                            <span>Firebase</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-back">
-                            <div class="project-content">
-                                <h3>Interactive Data Dashboard</h3>
-                                <p>A real-time data visualization dashboard for business analytics, featuring
-                                    customizable widgets and automated reporting.</p>
-                                <ul class="project-features">
-                                    <li><i class="fas fa-check-circle"></i> Real-time data updates</li>
-                                    <li><i class="fas fa-check-circle"></i> Interactive charts</li>
-                                    <li><i class="fas fa-check-circle"></i> Custom report generator</li>
-                                </ul>
-                                <div class="project-links">
-                                    <a href="#" class="btn small-btn"><i class="fas fa-external-link-alt"></i> Live
-                                        Demo</a>
-                                    <a href="#" class="btn small-btn secondary-btn"><i class="fab fa-github"></i>
-                                        Source</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card" data-category="ai" data-aos="fade-up" data-aos-delay="300">
-                    <div class="project-inner">
-                        <div class="project-front">
-                            <div class="project-image">
-                                <img src="assets/project3.svg" alt="AI-Powered Task Manager">
-                                <div class="project-overlay">
-                                    <div class="project-overlay-content">
-                                        <h3>AI-Powered Task Manager</h3>
-                                        <div class="project-tags">
-                                            <span>Python</span>
-                                            <span>TensorFlow</span>
-                                            <span>React</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-back">
-                            <div class="project-content">
-                                <h3>AI-Powered Task Manager</h3>
-                                <p>A smart task management application that uses machine learning to prioritize tasks
-                                    and suggest optimal scheduling.</p>
-                                <ul class="project-features">
-                                    <li><i class="fas fa-check-circle"></i> ML-based prioritization</li>
-                                    <li><i class="fas fa-check-circle"></i> Smart scheduling</li>
-                                    <li><i class="fas fa-check-circle"></i> Productivity analytics</li>
-                                </ul>
-                                <div class="project-links">
-                                    <a href="#" class="btn small-btn"><i class="fas fa-external-link-alt"></i> Live
-                                        Demo</a>
-                                    <a href="#" class="btn small-btn secondary-btn"><i class="fab fa-github"></i>
-                                        Source</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="project-card" data-category="automation web" data-aos="fade-up" data-aos-delay="400">
-                    <div class="project-inner">
-                        <div class="project-front">
-                            <div class="project-image">
-                                <div class="project-placeholder">
-                                    <i class="fas fa-code-branch"></i>
-                                </div>
-                                <div class="project-overlay">
-                                    <div class="project-overlay-content">
-                                        <h3>DevOps Automation Suite</h3>
-                                        <div class="project-tags">
-                                            <span>Docker</span>
-                                            <span>Jenkins</span>
-                                            <span>Python</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-back">
-                            <div class="project-content">
-                                <h3>DevOps Automation Suite</h3>
-                                <p>A collection of tools and scripts for automating CI/CD pipelines, infrastructure
-                                    provisioning, and monitoring.</p>
-                                <ul class="project-features">
-                                    <li><i class="fas fa-check-circle"></i> Automated deployments</li>
-                                    <li><i class="fas fa-check-circle"></i> Infrastructure as code</li>
-                                    <li><i class="fas fa-check-circle"></i> Monitoring dashboards</li>
-                                </ul>
-                                <div class="project-links">
-                                    <a href="#" class="btn small-btn"><i class="fas fa-external-link-alt"></i> Live
-                                        Demo</a>
-                                    <a href="#" class="btn small-btn secondary-btn"><i class="fab fa-github"></i>
-                                        Source</a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="more-projects" data-aos="fade-up">
-                <a href="#" class="btn primary-btn"><span>View All Projects</span> <i
-                        class="fas fa-arrow-right"></i></a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Tech <span class="accent">Skills</span></h2>
-            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">My digital toolbox & expertise</p>
-
-            <div class="skills-container">
-                <!-- Skill Visualization Area -->
-                <div class="skills-visual" data-aos="zoom-in">
-                    <div class="radar-chart-container">
-                        <canvas id="skillsRadarChart"></canvas>
-                    </div>
-                </div>
-
-                <!-- Skill Categories -->
-                <div class="skills-categories" data-aos="fade-left">
-                    <!-- Development Category -->
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
-                        <div class="category-header">
-                            <i class="fas fa-code category-icon"></i>
-                            <h3>Development</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <div class="skill-tag" data-skill="JavaScript" data-level="90">
-                                <span class="skill-name">JavaScript</span>
-                                <span class="skill-level">90%</span>
-                            </div>
-                            <div class="skill-tag" data-skill="Python" data-level="85">
-                                <span class="skill-name">Python</span>
-                                <span class="skill-level">85%</span>
-                            </div>
-                            <div class="skill-tag" data-skill="React" data-level="85">
-                                <span class="skill-name">React</span>
-                                <span class="skill-level">85%</span>
-                            </div>
-                            <div class="skill-tag" data-skill="Node.js" data-level="80">
-                                <span class="skill-name">Node.js</span>
-                                <span class="skill-level">80%</span>
-                            </div>
-                            <div class="skill-tag" data-skill="HTML/CSS" data-level="95">
-                                <span class="skill-name">HTML/CSS</span>
-                                <span class="skill-level">95%</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Automation Category -->
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
-                        <div class="category-header">
-                            <i class="fas fa-robot category-icon"></i>
-                            <h3>Automation</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <div class="skill-tag" data-skill="n8n" data-level="95">
-                                <span class="skill-name">n8n</span>
-                                <span class="skill-level">95%</span>
-                            </div>
-                            <div class="skill-tag" data-skill="API Integration" data-level="90">
-                                <span class="skill-name">API Integration</span>
-                                <span class="skill-level">90%</span>
-                            </div>
-                            <div class="skill-tag" data-skill="Workflow Design" data-level="85">
-                                <span class="skill-name">Workflow Design</span>
-                                <span class="skill-level">85%</span>
-                            </div>
-                            <div class="skill-tag" data-skill="RPA" data-level="75">
-                                <span class="skill-name">RPA</span>
-                                <span class="skill-level">75%</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- DevOps Category -->
-                    <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
-                        <div class="category-header">
-                            <i class="fas fa-server category-icon"></i>
-                            <h3>DevOps</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <div class="skill-tag" data-skill="Git" data-level="90">
-                                <span class="skill-name">Git</span>
-                                <span class="skill-level">90%</span>
-                            </div>
-                            <div class="skill-tag" data-skill="Docker" data-level="75">
-                                <span class="skill-name">Docker</span>
-                                <span class="skill-level">75%</span>
-                            </div>
-                            <div class="skill-tag" data-skill="AWS" data-level="70">
-                                <span class="skill-name">AWS</span>
-                                <span class="skill-level">70%</span>
-                            </div>
-                            <div class="skill-tag" data-skill="CI/CD" data-level="80">
-                                <span class="skill-name">CI/CD</span>
-                                <span class="skill-level">80%</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Skill Metrics -->
-            <div class="skill-metrics" data-aos="fade-up">
-                <div class="metric" data-aos="zoom-in" data-aos-delay="100">
-                    <div class="metric-value">5+</div>
-                    <div class="metric-label">Years<br>Coding</div>
-                </div>
-                <div class="metric" data-aos="zoom-in" data-aos-delay="200">
-                    <div class="metric-value">15+</div>
-                    <div class="metric-label">Tech<br>Stack</div>
-                </div>
-                <div class="metric" data-aos="zoom-in" data-aos-delay="300">
-                    <div class="metric-value">100+</div>
-                    <div class="metric-label">Workflows<br>Automated</div>
-                </div>
-                <div class="metric" data-aos="zoom-in" data-aos-delay="400">
-                    <div class="metric-value">∞</div>
-                    <div class="metric-label">Learning<br>Capacity</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Philosophy Section -->
-    <section id="philosophy" class="philosophy">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">My <span class="accent">Philosophy</span></h2>
-            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Thoughts on automation & problem-solving
-            </p>
-
-            <div class="philosophy-content">
-                <div class="quote-container" data-aos="fade-right">
-                    <div class="quote-mark"><i class="fas fa-quote-left"></i></div>
-                    <blockquote class="main-quote">
-                        <p>Automation isn't about replacing humans — it's about <span class="highlight">amplifying human
-                                potential</span> by eliminating the mundane and creating space for creativity.</p>
-                    </blockquote>
-                </div>
-
-                <div class="philosophy-principles" data-aos="fade-left">
-                    <div class="principle" data-aos="zoom-in" data-aos-delay="100">
-                        <div class="principle-icon">
-                            <i class="fas fa-brain"></i>
-                        </div>
-                        <h3>Think Systematically</h3>
-                        <p>Every problem is a system waiting to be understood. Break complex challenges into manageable
-                            components.</p>
-                    </div>
-
-                    <div class="principle" data-aos="zoom-in" data-aos-delay="200">
-                        <div class="principle-icon">
-                            <i class="fas fa-magic"></i>
-                        </div>
-                        <h3>Automate Thoughtfully</h3>
-                        <p>Automation should enhance human work, not replace the creative spark that drives innovation.
+                <div class="about-grid">
+                    <div class="about-bio reveal" data-reveal>
+                        <p>
+                            I'm a <strong>full-stack developer</strong> who specializes in <strong>AI and
+                                Python</strong>. I ship complete web applications — Angular/React front-ends on
+                            Node &amp; Express back-ends (MEAN/TypeScript) — and wire them up to AI agents, RAG
+                            pipelines, and n8n automations that do the heavy lifting.
+                        </p>
+                        <p>
+                            Right now I'm an AI &amp; Automation Engineer at <strong>Intercom Enterprises</strong>,
+                            delivering automation across departments — improving efficiency, cutting manual work, and
+                            accelerating delivery. I care about software that's practical, measurable, and built to
+                            evolve.
                         </p>
                     </div>
 
-                    <div class="principle" data-aos="zoom-in" data-aos-delay="300">
-                        <div class="principle-icon">
-                            <i class="fas fa-code-branch"></i>
+                    <aside class="spec-sheet reveal" data-reveal data-reveal-delay="2" aria-label="Quick facts">
+                        <div class="spec-row">
+                            <span class="spec-key">location</span>
+                            <span class="spec-val">Cairo, Egypt</span>
                         </div>
-                        <h3>Build for Evolution</h3>
-                        <p>Create solutions that can grow and adapt. The best code is alive, not static.</p>
-                    </div>
+                        <div class="spec-row">
+                            <span class="spec-key">focus</span>
+                            <span class="spec-val">full-stack web · AI agents · automation</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-key">education</span>
+                            <span class="spec-val">B.Sc. CIS — Ain Shams Univ. <em>'22–'26</em></span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-key">cert</span>
+                            <span class="spec-val">McKinsey.org Forward Program</span>
+                        </div>
+                        <div class="spec-row">
+                            <span class="spec-key">core</span>
+                            <span class="spec-val">Python · TypeScript · Angular · Node · LangChain</span>
+                        </div>
+                    </aside>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="testimonials">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Client <span class="accent">Feedback</span></h2>
-            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">What people say about working with me
-            </p>
-
-            <div class="testimonials-slider" data-aos="fade-up" data-aos-delay="200">
-                <!-- Testimonial 1 -->
-                <div class="testimonial-card">
-                    <div class="testimonial-content">
-                        <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
-                        <p>"John's ability to understand our business needs and translate them into efficient automation
-                            solutions saved our team countless hours of manual work. His technical expertise and
-                            problem-solving skills are truly impressive."</p>
-                    </div>
-                    <div class="testimonial-author">
-                        <img src="assets/testimonial1.svg" alt="Sarah Johnson">
-                        <div class="author-info">
-                            <h4>Sarah Johnson</h4>
-                            <p>CTO, TechInnovate</p>
-                        </div>
-                    </div>
+        <!-- Experience -->
+        <section id="work" class="section section-alt">
+            <div class="container">
+                <div class="section-head reveal" data-reveal>
+                    <span class="section-tag">// 03 — experience</span>
+                    <h2 class="section-title">The <span class="hl">path</span> so far.</h2>
                 </div>
 
-                <!-- Testimonial 2 -->
-                <div class="testimonial-card">
-                    <div class="testimonial-content">
-                        <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
-                        <p>"Working with John on our data visualization project was a game-changer. He delivered a
-                            solution that was not only technically sound but also intuitive and user-friendly. His
-                            attention to detail and commitment to quality are exceptional."</p>
-                    </div>
-                    <div class="testimonial-author">
-                        <img src="assets/testimonial2.svg" alt="Michael Chen">
-                        <div class="author-info">
-                            <h4>Michael Chen</h4>
-                            <p>Product Manager, DataViz Inc.</p>
+                <ol class="timeline">
+                    <li class="t-item reveal" data-reveal>
+                        <div class="t-marker"></div>
+                        <div class="t-card">
+                            <div class="t-top">
+                                <h3>AI &amp; Automation Engineer</h3>
+                                <span class="t-date">Sep 2025 — Present</span>
+                            </div>
+                            <p class="t-org">Intercom Enterprises · Cairo <span class="t-note">(prev. AI Intern, Jul–Aug
+                                    2025)</span></p>
+                            <p class="t-desc">Deliver automation solutions across multiple departments — improving
+                                efficiency, reducing manual work, and accelerating project delivery through AI-driven
+                                workflows and integrations.</p>
+                            <div class="tags">
+                                <span>n8n</span><span>Python</span><span>LangChain</span><span>AI Agents</span>
+                            </div>
                         </div>
-                    </div>
-                </div>
+                    </li>
 
-                <!-- Testimonial 3 -->
-                <div class="testimonial-card">
-                    <div class="testimonial-content">
-                        <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
-                        <p>"John's expertise in API integrations and automation workflows transformed our internal
-                            processes. He's not just a developer; he's a strategic thinker who understands how
-                            technology can drive business value."</p>
-                    </div>
-                    <div class="testimonial-author">
-                        <img src="assets/testimonial3.svg" alt="Emily Rodriguez">
-                        <div class="author-info">
-                            <h4>Emily Rodriguez</h4>
-                            <p>Operations Director, AutomateNow</p>
+                    <li class="t-item reveal" data-reveal>
+                        <div class="t-marker"></div>
+                        <div class="t-card">
+                            <div class="t-top">
+                                <h3>Data Scientist</h3>
+                                <span class="t-date">Jul 2024 — Sep 2024</span>
+                            </div>
+                            <p class="t-org">Phoenix Consulting · Cairo</p>
+                            <p class="t-desc">Built web scrapers, cleaned and stored data in SQL, designed Power BI
+                                dashboards, and trained an ML model to predict real-estate prices — delivering
+                                actionable, predictive insight end-to-end.</p>
+                            <div class="tags">
+                                <span>Python</span><span>SQL</span><span>Power BI</span><span>Machine Learning</span>
+                            </div>
                         </div>
-                    </div>
-                </div>
+                    </li>
+
+                    <li class="t-item reveal" data-reveal>
+                        <div class="t-marker"></div>
+                        <div class="t-card">
+                            <div class="t-top">
+                                <h3>Data Science Intern</h3>
+                                <span class="t-date">Sep 2023 — Oct 2023</span>
+                            </div>
+                            <p class="t-org">Phoenix Consulting · Cairo</p>
+                            <p class="t-desc">Assisted with data analysis and model development — cleaning,
+                                manipulation, visualization, and web scraping to extract insight from large datasets
+                                across remote and on-site teams.</p>
+                            <div class="tags">
+                                <span>Python</span><span>Web Scraping</span><span>Data Viz</span>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="t-item reveal" data-reveal>
+                        <div class="t-marker"></div>
+                        <div class="t-card">
+                            <div class="t-top">
+                                <h3>Communication Trainee</h3>
+                                <span class="t-date">Aug 2023</span>
+                            </div>
+                            <p class="t-org">Egyptian Natural Gas Company (GASCO) · Cairo</p>
+                            <p class="t-desc">An early professional experience that built my foundation in
+                                communication, collaboration, and problem-solving inside a large enterprise
+                                environment.</p>
+                            <div class="tags">
+                                <span>Communication</span><span>Teamwork</span>
+                            </div>
+                        </div>
+                    </li>
+                </ol>
             </div>
+        </section>
 
-            <div class="testimonial-controls">
-                <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
-                <div class="testimonial-dots"></div>
-                <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
-            </div>
-        </div>
-    </section>
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-head reveal" data-reveal>
+                    <span class="section-tag">// 04 — selected work</span>
+                    <h2 class="section-title">Things I've <span class="hl">built</span>.</h2>
+                </div>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="glitch-overlay contact-overlay"></div>
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">Let's <span class="accent">Connect</span></h2>
-            <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Let's Build Something Cool Together ✨
-            </p>
-
-            <div class="contact-content">
-                <div class="contact-info" data-aos="fade-right">
-                    <div class="contact-card">
-                        <div class="contact-header">
-                            <div class="contact-avatar">
-                                <img src="assets/profile-placeholder.svg" alt="Abdelfattah Mohammed"
-                                    class="mini-avatar">
-                            </div>
-                            <div class="contact-status">
-                                <span class="status-indicator"></span>
-                                <span class="status-text">Available for projects</span>
-                            </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project reveal" data-reveal>
+                        <div class="project-head">
+                            <span class="project-no">01</span>
+                            <span class="project-kind">professional · end-to-end</span>
                         </div>
-
-                        <div class="contact-details">
-                            <div class="contact-item">
-                                <div class="contact-icon">
-                                    <i class="fas fa-envelope"></i>
-                                </div>
-                                <div class="contact-text">
-                                    <h3>Email</h3>
-                                    <p><a href="mailto:john.doe@example.com">john.doe@example.com</a></p>
-                                </div>
-                            </div>
-
-                            <div class="contact-item">
-                                <div class="contact-icon">
-                                    <i class="fas fa-map-marker-alt"></i>
-                                </div>
-                                <div class="contact-text">
-                                    <h3>Location</h3>
-                                    <p>San Francisco, CA</p>
-                                </div>
-                            </div>
-
-                            <div class="contact-item">
-                                <div class="contact-icon">
-                                    <i class="fas fa-clock"></i>
-                                </div>
-                                <div class="contact-text">
-                                    <h3>Working Hours</h3>
-                                    <p>Mon - Fri: 9am - 6pm PST</p>
-                                </div>
-                            </div>
+                        <h3 class="project-title">Real-Estate Pricing Predictor</h3>
+                        <p class="project-desc">A full pipeline at Phoenix Consulting: scrape live listings → clean and
+                            store in SQL → visualize in Power BI → train an ML model that predicts accurate property
+                            prices.</p>
+                        <div class="tags">
+                            <span>Python</span><span>SQL</span><span>Power BI</span><span>Scikit-learn</span>
                         </div>
+                        <div class="project-links">
+                            <span class="project-link muted">private engagement</span>
+                        </div>
+                    </article>
 
-                        <div class="social-links">
-                            <a href="#" class="social-link" aria-label="GitHub Profile">
-                                <i class="fab fa-github"></i>
-                                <span class="social-hover">GitHub</span>
+                    <!-- Project 2 -->
+                    <article class="project reveal" data-reveal data-reveal-delay="1">
+                        <div class="project-head">
+                            <span class="project-no">02</span>
+                            <span class="project-kind">computer vision</span>
+                        </div>
+                        <h3 class="project-title">Plant Disease Recognition</h3>
+                        <p class="project-desc">A computer-vision classifier that identifies plant diseases from leaf
+                            images — built as a deep-learning project during my CS studies at FCIS.</p>
+                        <div class="tags">
+                            <span>Python</span><span>Computer Vision</span><span>Deep Learning</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Abdomqq/Plant-Disease-Recognition" target="_blank"
+                                rel="noopener" class="project-link">
+                                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                                    <path
+                                        d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                                </svg>
+                                source
                             </a>
-                            <a href="#" class="social-link" aria-label="LinkedIn Profile">
-                                <i class="fab fa-linkedin"></i>
-                                <span class="social-hover">LinkedIn</span>
-                            </a>
-                            <a href="#" class="social-link" aria-label="Twitter Profile">
-                                <i class="fab fa-twitter"></i>
-                                <span class="social-hover">Twitter</span>
-                            </a>
-                            <a href="#" class="social-link" aria-label="CodePen Profile">
-                                <i class="fab fa-codepen"></i>
-                                <span class="social-hover">CodePen</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project reveal" data-reveal data-reveal-delay="2">
+                        <div class="project-head">
+                            <span class="project-no">03</span>
+                            <span class="project-kind">machine learning</span>
+                        </div>
+                        <h3 class="project-title">Song Popularity Prediction</h3>
+                        <p class="project-desc">An ML model that predicts a track's popularity from its audio and
+                            metadata features — feature engineering, model training, and evaluation in a notebook
+                            workflow.</p>
+                        <div class="tags">
+                            <span>Python</span><span>Pandas</span><span>ML</span><span>Jupyter</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Abdomqq/song-popularity-prediction-ml" target="_blank"
+                                rel="noopener" class="project-link">
+                                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                                    <path
+                                        d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                                </svg>
+                                source
                             </a>
                         </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project reveal" data-reveal data-reveal-delay="3">
+                        <div class="project-head">
+                            <span class="project-no">04</span>
+                            <span class="project-kind">machine learning</span>
+                        </div>
+                        <h3 class="project-title">Income Prediction</h3>
+                        <p class="project-desc">A classification model predicting income brackets from census-style
+                            data — data cleaning, encoding, and supervised learning built for my university AI course.
+                        </p>
+                        <div class="tags">
+                            <span>Python</span><span>Scikit-learn</span><span>ML</span><span>Jupyter</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Abdomqq/income-prediction-ml" target="_blank" rel="noopener"
+                                class="project-link">
+                                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                                    <path
+                                        d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                                </svg>
+                                source
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="projects-foot reveal" data-reveal>
+                    More on
+                    <a href="https://github.com/Abdomqq" target="_blank" rel="noopener">github.com/Abdomqq</a> →
+                </p>
+            </div>
+        </section>
+
+        <!-- Stack -->
+        <section id="stack" class="section section-alt">
+            <div class="container">
+                <div class="section-head reveal" data-reveal>
+                    <span class="section-tag">// 05 — stack</span>
+                    <h2 class="section-title">Tools I reach for.</h2>
+                </div>
+
+                <div class="stack-grid">
+                    <div class="stack-col reveal" data-reveal>
+                        <h3 class="stack-cat"><span class="stack-prompt">~</span> languages</h3>
+                        <ul class="stack-list">
+                            <li>Python</li>
+                            <li>TypeScript</li>
+                            <li>JavaScript</li>
+                            <li>SQL</li>
+                        </ul>
+                    </div>
+                    <div class="stack-col reveal" data-reveal data-reveal-delay="1">
+                        <h3 class="stack-cat"><span class="stack-prompt">~</span> web &amp; full-stack</h3>
+                        <ul class="stack-list">
+                            <li>Angular</li>
+                            <li>React</li>
+                            <li>Node.js</li>
+                            <li>Express</li>
+                            <li>MongoDB</li>
+                            <li>HTML / CSS</li>
+                        </ul>
+                    </div>
+                    <div class="stack-col reveal" data-reveal data-reveal-delay="2">
+                        <h3 class="stack-cat"><span class="stack-prompt">~</span> ai &amp; ml</h3>
+                        <ul class="stack-list">
+                            <li>LangChain</li>
+                            <li>AI Agents</li>
+                            <li>RAG</li>
+                            <li>Machine Learning</li>
+                            <li>Computer Vision</li>
+                        </ul>
+                    </div>
+                    <div class="stack-col reveal" data-reveal data-reveal-delay="3">
+                        <h3 class="stack-cat"><span class="stack-prompt">~</span> automation &amp; data</h3>
+                        <ul class="stack-list">
+                            <li>n8n</li>
+                            <li>Web Scraping</li>
+                            <li>API Integration</li>
+                            <li>Power BI</li>
+                            <li>Pandas</li>
+                        </ul>
                     </div>
                 </div>
+            </div>
+        </section>
 
-                <div class="contact-form-container" data-aos="fade-left">
-                    <form id="contactForm" class="contact-form">
-                        <div class="form-header">
-                            <i class="fas fa-paper-plane"></i>
-                            <h3>Send me a message</h3>
-                        </div>
+        <!-- Contact -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="contact-inner reveal" data-reveal>
+                    <span class="section-tag">// 06 — contact</span>
+                    <h2 class="contact-title">Let's build something that<br><span class="hl">works while you
+                            sleep.</span></h2>
+                    <p class="contact-lede">Open to roles, freelance automation, and interesting AI problems. The
+                        fastest way to reach me is email.</p>
 
-                        <div class="form-group">
-                            <label for="name" class="form-label">Name</label>
-                            <div class="input-container">
-                                <i class="fas fa-user input-icon"></i>
-                                <input type="text" id="name" name="name" class="form-input" placeholder="Your name"
-                                    required>
-                            </div>
-                        </div>
+                    <a href="mailto:fattahhussin946@gmail.com?subject=Let's%20work%20together"
+                        class="btn btn-solid btn-lg">
+                        fattahhussin946@gmail.com
+                        <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                            <path d="M5 12h14M13 6l6 6-6 6" />
+                        </svg>
+                    </a>
 
-                        <div class="form-group">
-                            <label for="email" class="form-label">Email</label>
-                            <div class="input-container">
-                                <i class="fas fa-envelope input-icon"></i>
-                                <input type="email" id="email" name="email" class="form-input" placeholder="Your email"
-                                    required>
-                            </div>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="subject" class="form-label">Subject</label>
-                            <div class="input-container">
-                                <i class="fas fa-bookmark input-icon"></i>
-                                <input type="text" id="subject" name="subject" class="form-input"
-                                    placeholder="Project inquiry / Collaboration / Other" required>
-                            </div>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="message" class="form-label">Message</label>
-                            <div class="input-container textarea-container">
-                                <i class="fas fa-comment-alt input-icon textarea-icon"></i>
-                                <textarea id="message" name="message" class="form-input" rows="5"
-                                    placeholder="Tell me about your project or idea..." required></textarea>
-                            </div>
-                        </div>
-
-                        <button type="submit" class="btn primary-btn submit-btn">
-                            <span class="btn-text">Send Message</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </button>
-                    </form>
+                    <div class="contact-links">
+                        <a href="https://github.com/Abdomqq" target="_blank" rel="noopener" class="contact-link">
+                            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                                <path
+                                    d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" />
+                            </svg>
+                            GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/abdelfattah-mohmd" target="_blank" rel="noopener"
+                            class="contact-link">
+                            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                                <path
+                                    d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5ZM3 9h4v12H3V9Zm6 0h3.8v1.71h.05c.53-.95 1.83-1.95 3.76-1.95 4.02 0 4.76 2.5 4.76 5.76V21h-4v-5.78c0-1.38-.03-3.15-2-3.15-2 0-2.31 1.5-2.31 3.05V21H9V9Z" />
+                            </svg>
+                            LinkedIn
+                        </a>
+                        <a href="mailto:fattahhussin946@gmail.com" class="contact-link">
+                            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                                <path
+                                    d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm.4 2L12 13l8.6-6" />
+                            </svg>
+                            Email
+                        </a>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo" data-aos="fade-up">
-                    <span class="logo-text">{ Code<span class="accent">Lab</span> }</span>
-                </div>
-
-                <div class="footer-nav" data-aos="fade-up" data-aos-delay="100">
-                    <a href="#home" class="footer-link">Home</a>
-                    <a href="#about" class="footer-link">Journey</a>
-                    <a href="#projects" class="footer-link">Projects</a>
-                    <a href="#skills" class="footer-link">Skills</a>
-                    <a href="#philosophy" class="footer-link">Philosophy</a>
-                    <a href="#contact" class="footer-link">Connect</a>
-                </div>
-
-                <div class="footer-social" data-aos="fade-up" data-aos-delay="200">
-                    <a href="#" class="social-link" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
-                    <a href="#" class="social-link" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
-                    <a href="#" class="social-link" aria-label="Twitter Profile"><i class="fab fa-twitter"></i></a>
-                    <a href="#" class="social-link" aria-label="CodePen Profile"><i class="fab fa-codepen"></i></a>
-                </div>
-
-                <div class="footer-bottom" data-aos="fade-up" data-aos-delay="300">
-                    <p class="copyright">&copy; <span id="current-year">2023</span> Abdelfattah Mohammed. All Rights
-                        Reserved.</p>
-                    <p class="footer-tagline">Crafted with <i class="fas fa-heart"></i> and <i
-                            class="fas fa-coffee"></i></p>
-                </div>
-            </div>
+    <footer class="site-footer">
+        <div class="container footer-wrap">
+            <span class="footer-brand"><span class="brand-mark sm">AM</span> abdelfattah<span
+                    class="brand-dot">.</span>dev</span>
+            <span class="footer-meta">© <span id="year">2026</span> Abdelfattah Mohammed · Cairo, EG</span>
+            <span class="footer-meta">built from scratch — no templates</span>
         </div>
     </footer>
 
-    <!-- JavaScript -->
     <script src="js/main.js"></script>
-</body>
-
-</html>
-
-<div class="footer-nav" data-aos="fade-up" data-aos-delay="100">
-    <a href="#home" class="footer-link">Home</a>
-    <a href="#about" class="footer-link">Journey</a>
-    <a href="#projects" class="footer-link">Projects</a>
-    <a href="#skills" class="footer-link">Skills</a>
-    <a href="#philosophy" class="footer-link">Philosophy</a>
-    <a href="#contact" class="footer-link">Connect</a>
-</div>
-
-<div class="footer-social" data-aos="fade-up" data-aos-delay="200">
-    <a href="#" class="social-link" aria-label="GitHub Profile"><i class="fab fa-github"></i></a>
-    <a href="#" class="social-link" aria-label="LinkedIn Profile"><i class="fab fa-linkedin"></i></a>
-    <a href="#" class="social-link" aria-label="Twitter Profile"><i class="fab fa-twitter"></i></a>
-    <a href="#" class="social-link" aria-label="CodePen Profile"><i class="fab fa-codepen"></i></a>
-</div>
-
-<div class="footer-bottom" data-aos="fade-up" data-aos-delay="300">
-    <p class="copyright">&copy; <span id="current-year">2023</span> Abdelfattah Mohammed. All Rights Reserved.</p>
-    <p class="footer-tagline">Crafted with <i class="fas fa-heart"></i> and <i class="fas fa-coffee"></i></p>
-</div>
-</div>
-</div>
-</footer>
-
-<!-- JavaScript -->
-<script src="js/main.js"></script>
 </body>
 
 </html>
