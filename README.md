@@ -1,4 +1,4 @@
-# Abdelfattah Mohammed — Portfolio
+# Abdelfattah Mohammed's Portfolio
 
 Personal portfolio for **Abdelfattah Mohammed**, AI & Automation Engineer based in Cairo, Egypt.
 
