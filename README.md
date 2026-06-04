@@ -18,7 +18,7 @@ No build step. Inline SVG icons; the favicon is an inline data-URI monogram.
 
 `home` · `about` · `work` (experience) · `projects` · `stack` · `contact`
 
-All content is real CV data — no placeholder stats or testimonials.
+All content is real CV data  no placeholder stats or testimonials.
 
 ## Run locally
 
